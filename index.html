@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel Bot</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #0b0f19;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  color: #22c55e;
+}
+
+.card {
+  background: #151c2b;
+  border: 1px solid #273246;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.status {
+  color: #facc15;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: white;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+.menu {
+  padding: 12px;
+  background: #0b0f19;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>BOT WHATSAPP</h1>
+<p>Dashboard kontrol bot</p>
+
+<div class="card">
+<h3>Status Panel</h3>
+<p class="status" id="status">
+Panel siap digunakan
+</p>
+
+<button onclick="testPanel()">
+Tes Panel
+</button>
+</div>
+
+<div class="card">
+<h3>Menu Dashboard</h3>
+
+<div class="menu">Auto Reply</div>
+<div class="menu">Menu Bot</div>
+<div class="menu">Pengaturan</div>
+<div class="menu">Status Bot</div>
+</div>
+
+<div class="card">
+<h3>Informasi</h3>
+<p>Panel versi 1.0</p>
+<p>Mode: Dashboard</p>
+</div>
+
+</div>
+
+<script>
+function testPanel() {
+  document.getElementById("status").innerText =
+  "Dashboard berhasil berjalan!";
+}
+</script>
+
+</body>
+  </html>
