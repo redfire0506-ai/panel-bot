@@ -1,0 +1,6 @@
+{
+  "botName": "Bot WhatsApp",
+  "autoReply": true,
+  "replyMessage": "Halo! Pesan kamu sudah diterima.",
+  "prefix": "."
+}
